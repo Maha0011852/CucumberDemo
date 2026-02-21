@@ -1,0 +1,14 @@
+18:09:51.299 [main] TRACE - Resolving type for handle worksheetf539doctype
+18:09:51.322 [main] TRACE - Resolving type for handle ctworksheet530dtype
+18:09:51.337 [main] TRACE - Resolving type for handle ctsheetdata8408type
+18:09:51.338 [main] TRACE - Resolving type for handle ctrowdd39type
+18:09:51.349 [main] TRACE - Resolving type for handle ctcell842btype
+18:09:51.357 [main] TRACE - Resolving type for handle stcellrefe4e0type
+18:09:51.371 [main] TRACE - Resolving type for handle ctcols627ctype
+18:09:51.377 [main] TRACE - Resolving type for handle ctcola95ftype
+18:09:51.407 [main] TRACE - Resolving type for handle stxstringf179type
+18:09:51.413 [main] TRACE - Resolving type for handle stcelltypebf95type
+18:10:19.424 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:10:19.425 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:10:49.939 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:10:49.941 [main] DEBUG - Parsing relationship: /_rels/.rels
